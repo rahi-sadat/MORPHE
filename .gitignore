@@ -1,0 +1,11 @@
+# Secrets & Firebase config (never commit API keys)
+**/Secrets.swift
+**/GoogleService-Info.plist
+
+# Xcode & macOS
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
+*.swp
